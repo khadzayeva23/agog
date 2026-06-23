@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Self-Efficacy: Toward a Unifying Theory of Behavioral Change",
+    "authors": "Albert Bandura",
+    "year": 1977,
+    "journal": "Psychological Review",
+    "summary": "Introduced the concept that people's beliefs in their capabilities to perform specific actions profoundly influence their motivation, emotional states, and behavior. This framework became foundational for understanding athletic performance and exercise adherence.",
+    "tags": ["self-efficacy", "motivation", "clinical", "sports"],
+    "link": "https://doi.org/10.1037/0033-295X.84.2.191"
+  },
+  {
+    "id": 2,
+    "title": "A Theory of Human Motivation",
+    "authors": "Abraham H. Maslow",
+    "year": 1943,
+    "journal": "Psychological Review",
+    "summary": "Proposed the hierarchy of needs model, arguing that human motivation progresses through physiological, safety, belonging, esteem, and self-actualisation stages. Remains one of the most widely cited frameworks in psychology and organisational behaviour.",
+    "tags": ["motivation", "humanistic", "hierarchy", "developmental"],
+    "link": "https://doi.org/10.1037/h0054346"
+  },
+  {
+    "id": 3,
+    "title": "The 'What' and 'Why' of Goal Pursuits: Human Needs and the Self-Determination of Behavior",
+    "authors": "Edward L. Deci & Richard M. Ryan",
+    "year": 2000,
+    "journal": "Psychological Inquiry",
+    "summary": "Formalised Self-Determination Theory, identifying autonomy, competence, and relatedness as universal psychological needs. Transformed our understanding of intrinsic motivation in education, sport, healthcare, and workplace settings.",
+    "tags": ["self-determination", "motivation", "autonomy", "exercise"],
+    "link": "https://doi.org/10.1207/S15327965PLI1104_01"
+  },
+  {
+    "id": 4,
+    "title": "Prospect Theory: An Analysis of Decision under Risk",
+    "authors": "Daniel Kahneman & Amos Tversky",
+    "year": 1979,
+    "journal": "Econometrica",
+    "summary": "Demonstrated that people evaluate potential losses and gains asymmetrically, challenging classical rational-choice theory. Launched the field of behavioural economics and earned Kahneman the Nobel Prize.",
+    "tags": ["cognitive", "decision-making", "behavioural economics", "bias"],
+    "link": "https://doi.org/10.2307/1914185"
+  },
+  {
+    "id": 5,
+    "title": "Ego Depletion: Is the Active Self a Limited Resource?",
+    "authors": "Roy F. Baumeister, Ellen Bratslavsky, Mark Muraven & Dianne M. Tice",
+    "year": 1998,
+    "journal": "Journal of Personality and Social Psychology",
+    "summary": "Proposed the strength model of self-control, suggesting willpower draws from a finite resource that can be depleted. Sparked decades of research and a major replication debate that reshaped how psychology evaluates evidence.",
+    "tags": ["self-regulation", "willpower", "social", "replication"],
+    "link": "https://doi.org/10.1037/0022-3514.74.5.1252"
+  },
+  {
+    "id": 6,
+    "title": "Mindset: The New Psychology of Success",
+    "authors": "Carol S. Dweck",
+    "year": 2006,
+    "journal": "Random House",
+    "summary": "Distinguished between fixed and growth mindsets, showing that beliefs about intelligence and talent shape learning, resilience, and achievement. Widely applied in education, coaching, and organisational development.",
+    "tags": ["growth-mindset", "motivation", "developmental", "education"],
+    "link": "https://doi.org/10.1080/00461520.2012.722511"
+  }
+]
